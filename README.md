@@ -1,6 +1,7 @@
 ## Welcome to my profile 😁
 
 My name is Federico, I'm a recent graduate in Computer Engineering at UNIPR, IT.
+
 I’m interested in data, AI solutions and prompt engineering, and in creating & designing new things.
 
 <!--
